@@ -2,7 +2,7 @@
 
 <a href="https://panchalakshay.com/"><img src="profile/hero.svg" width="100%" alt="Akshay Panchal, Lead AI Engineer. Agents, RAG and LLMs."></a>
 
-<a href="https://panchalakshay.com/"><img src="https://img.shields.io/badge/Website-e50914?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a> <a href="https://www.linkedin.com/in/akshay-panchal8702/"><img src="https://img.shields.io/badge/LinkedIn-333333?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a> <a href="mailto:panchalakshay2708@gmail.com"><img src="https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://panchalakshay.com/"><img src="https://img.shields.io/badge/Website-e50914?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a> <a href="https://www.linkedin.com/in/akshaypanchal-analytics/"><img src="https://img.shields.io/badge/LinkedIn-333333?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a> <a href="mailto:panchalakshay2708@gmail.com"><img src="https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
 <img src="profile/episodes.svg" width="100%" alt="Continue exploring">
 
