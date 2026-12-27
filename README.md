@@ -6,9 +6,21 @@
 
 <img src="profile/episodes.svg" width="100%" alt="Continue exploring">
 
-<img src="profile/products.svg" width="100%" alt="Products I have worked on at Baseel">
+### Now Streaming: products I have worked on at Baseel
 
-<sub>Official product pages: <a href="https://baseel.com/products/ai-ml-portfolio/cyprawall">CypraWall</a> · <a href="https://baseel.com/products/ai-ml-portfolio/cypraverdict">CypraVerdict</a> · <a href="https://baseel.com/products/ai-ml-portfolio/baseel-sterna">Baseel Sterna</a> · <a href="https://baseel.com/products/ai-ml-portfolio/baseel-weaver">Baseel Weaver</a> · <a href="https://baseel.com/products/ai-ml-portfolio/baseel-ibis">Baseel Ibis</a> · <a href="https://baseel.com/products/ai-ml-portfolio/cypradb">CypraDB</a> · <a href="https://baseel.com/products/ai-ml-portfolio/cyprafiles">CypraFiles</a> · <a href="https://baseel.com/products/ai-ml-portfolio/cyprascribe">CypraScribe</a> · <a href="https://baseel.com/products/ai-ml-portfolio/cyprabidsmith">CypraBidSmith</a> · <a href="https://baseel.com/products/ai-ml-portfolio/cyprahunt">CypraHunt</a> · <a href="https://baseel.com/products/ai-ml-portfolio/cypraedge">CypraEdge</a></sub>
+<a href="https://baseel.com/products/ai-ml-portfolio/cyprawall"><img src="profile/card-cyprawall.svg" width="32%" alt="cyprawall"></a>
+<a href="https://baseel.com/products/ai-ml-portfolio/cypraverdict"><img src="profile/card-cypraverdict.svg" width="32%" alt="cypraverdict"></a>
+<a href="https://baseel.com/products/ai-ml-portfolio/baseel-sterna"><img src="profile/card-baseel-sterna.svg" width="32%" alt="baseel-sterna"></a>
+<a href="https://baseel.com/products/ai-ml-portfolio/baseel-weaver"><img src="profile/card-baseel-weaver.svg" width="32%" alt="baseel-weaver"></a>
+<a href="https://baseel.com/products/ai-ml-portfolio/baseel-ibis"><img src="profile/card-baseel-ibis.svg" width="32%" alt="baseel-ibis"></a>
+<a href="https://baseel.com/products/ai-ml-portfolio/cypradb"><img src="profile/card-cypradb.svg" width="32%" alt="cypradb"></a>
+<a href="https://baseel.com/products/ai-ml-portfolio/cyprafiles"><img src="profile/card-cyprafiles.svg" width="32%" alt="cyprafiles"></a>
+<a href="https://baseel.com/products/ai-ml-portfolio/cyprascribe"><img src="profile/card-cyprascribe.svg" width="32%" alt="cyprascribe"></a>
+<a href="https://baseel.com/products/ai-ml-portfolio/cyprabidsmith"><img src="profile/card-cyprabidsmith.svg" width="32%" alt="cyprabidsmith"></a>
+<a href="https://baseel.com/products/ai-ml-portfolio/cyprahunt"><img src="profile/card-cyprahunt.svg" width="32%" alt="cyprahunt"></a>
+<a href="https://baseel.com/products/ai-ml-portfolio/cypraedge"><img src="profile/card-cypraedge.svg" width="32%" alt="cypraedge"></a>
+
+<sub>Select a card to open its official product page.</sub>
 
 <img src="profile/story.svg" width="100%" alt="Screenplay: who Akshay is and how he works">
 
