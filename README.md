@@ -24,6 +24,9 @@
 
 <img src="profile/story.svg" width="100%" alt="Screenplay: who Akshay is and how he works">
 
+**Clearway Companion**, an AI assistive wearable. Preprint on SSRN (Elsevier), 2024.  
+DOI: [10.2139/ssrn.4809356](https://doi.org/10.2139/ssrn.4809356)
+
 <img src="profile/studio.svg" width="100%" alt="IDE: VS Code, PyCharm, Colab, Jupyter, Arduino IDE">
 
 <img src="profile/skills.svg" width="100%" alt="Skills across agents, models, data, backend, cloud and frontend">
