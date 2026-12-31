@@ -30,7 +30,6 @@ DOI: [10.2139/ssrn.4809356](https://doi.org/10.2139/ssrn.4809356)
 ### Coming next
 
 **LexAI**: finishing the enterprise legal assistant end to end  
-**RAG**: rebuilding the notebooks into a web application  
 **ChatMind**: completing the trading journal  
 **New project**: a custom build of my own
 
