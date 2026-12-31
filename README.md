@@ -27,6 +27,13 @@
 **Clearway Companion**, an AI assistive wearable. SSRN (Elsevier), 2024.  
 DOI: [10.2139/ssrn.4809356](https://doi.org/10.2139/ssrn.4809356)
 
+### Coming next
+
+**LexAI**: finishing the enterprise legal assistant end to end  
+**RAG**: rebuilding the notebooks into a web application  
+**ChatMind**: completing the trading journal  
+**New project**: a custom build of my own
+
 <img src="profile/studio.svg" width="100%" alt="IDE: VS Code, PyCharm, Colab, Jupyter, Arduino IDE">
 
 <img src="profile/skills.svg" width="100%" alt="Skills across agents, models, data, backend, cloud and frontend">
